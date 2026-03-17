@@ -1,0 +1,12 @@
+{
+    "name": "Contact",
+    "module": "Simple-crm-059c861b",
+    "doctype": "DocType",
+    "fields": [
+        {
+            "fieldname": "title",
+            "fieldtype": "Data",
+            "label": "Title"
+        }
+    ]
+}
